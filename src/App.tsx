@@ -9,7 +9,6 @@ import { motion, AnimatePresence } from 'motion/react';
 import { Tone, Language, TONES, LANGUAGES, THEMES } from './types.ts';
 import { transformText } from './lib/gemini.ts';
 import { cn } from './lib/utils.ts';
-import { InstallPrompt } from './components/InstallPrompt.tsx';
 import { ThemeSelector } from './components/ThemeSelector.tsx';
 import { CustomSelector } from './components/CustomSelector.tsx';
 
@@ -161,7 +160,6 @@ export default function App() {
         <div className="flex items-center gap-2 md:gap-4">
           <ThemeSelector currentTheme={theme} onThemeChange={setTheme} />
           <div className="flex items-center gap-2 md:gap-3 pl-2 border-l border-white/10">
-            <InstallPrompt />
             <div 
               className="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full"
               style={{ 

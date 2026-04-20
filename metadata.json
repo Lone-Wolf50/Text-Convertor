@@ -1,6 +1,6 @@
 {
   "name": "Wolf Board",
-  "description": "Premium AI writing assistant with tone transformation, translation, and PWA capabilities.",
+  "description": "Premium AI writing assistant with tone transformation and translation.",
   "requestFramePermissions": [],
   "majorCapabilities": []
 }
